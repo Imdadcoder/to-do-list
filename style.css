@@ -1,0 +1,118 @@
+body {
+    font-family: sans-serif;
+    background-color: #f0f0f0;
+    color: #333;
+    padding: 2rem;
+    transition: all 0.3s ease;
+}
+
+ .container{
+    max-width: 400px;
+    margin: auto;
+    background: #fff;
+    padding: 1rem;
+    border-radius: 10px;
+    box-shadow: 0 0 10px #ccc;
+
+}
+
+ .input-section{
+    display: flex;
+    gap: 0.5rem;
+ }
+
+ #task-input{
+    flex: 1;
+    padding: 0.5rem;
+ }
+
+ #add-btn, #toggle-mode{
+    padding: 0.5rem, 1rem;
+    cursor: pointer;
+ }
+
+ ul{
+    list-style: none;
+    padding: 0;
+    margin-top: 1rem;
+ }
+
+ li{
+    display: flex;
+    justify-content: space-between;
+    padding: 0.5rem;
+    background: #eee;
+    margin-top: 0.5rem;
+    border-radius: 5px;
+    border-radius: 5px;
+ }
+
+ .dark-mode{
+    background-color: #1e1e1e;
+    color: #f5f5f5;
+ }
+
+ .dark-mode .container{
+    background: #333;
+ }
+
+ .dark-mode li{
+    background: #444;
+ }
+
+ @keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+li {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.5rem;
+  background: #eee;
+  margin-top: 0.5rem;
+  border-radius: 5px;
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+button {
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+button:hover {
+  transform: scale(1.05);
+  background-color: #ddd;
+}
+
+body, .container, li {
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+#task-input:focus {
+  outline: none;
+  border: 2px solid #5c6bc0;
+  box-shadow: 0 0 5px rgba(92, 107, 192, 0.5);
+  transition: all 0.2s ease;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.container {
+  animation: slideIn 0.5s ease-in-out;
+}
+
